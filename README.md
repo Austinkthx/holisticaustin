@@ -29,4 +29,4 @@ Commit and push changes to `development`, then review the Vercel preview deploym
 
 ## Current limitations
 
-The contact interface is currently a visual placeholder; it does not send messages or book sessions. This restructuring intentionally preserves the existing appearance and behavior.
+The contact form has accessible labels and validation attributes, but is intentionally disabled until a real message delivery provider and recipient are configured. No inquiries are collected or transmitted. The page has basic search and social metadata, mobile layout refinements, visible keyboard focus, and reduced-motion support. Do not enable the form until end-to-end delivery is tested.

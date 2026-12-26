@@ -3,22 +3,30 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Holistic Austin</title>
+  <title>Holistic Austin | Pilates &amp; Movement</title>
+  <meta name="description" content="Explore Reformer Pilates, apparatus classes and personalized private sessions at Holistic Austin. Move with intention and build a balanced movement practice." />
+  <link rel="canonical" href="https://www.holisticaustin.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Holistic Austin | Pilates &amp; Movement" />
+  <meta property="og:description" content="Reformer Pilates, apparatus classes and personalized private sessions." />
+  <meta property="og:url" content="https://www.holisticaustin.com/" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@200;300;400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css" />
   <script src="js/main.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
 
-  <nav>
-    <a class="nav-logo" href="#">Holistic Austin</a>
+  <nav aria-label="Main navigation">
+    <a class="nav-logo" href="#main-content">Holistic Austin</a>
     <ul class="nav-links">
       <li><a href="#services">Services</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
 
+  <main id="main-content" tabindex="-1">
   <!-- HERO -->
   <section class="hero">
     <div class="hero-left">
@@ -26,11 +34,11 @@
       <h1 class="hero-title">Move with <em>intention.</em><br>Live with balance.</h1>
       <p class="hero-sub">A holistic approach to movement, breath, and well-being — rooted in Pilates and designed for real life.</p>
       <div class="hero-cta">
-        <a href="#contact" class="btn-primary">Book a Session</a>
+        <a href="#contact" class="btn-primary">Request a Session</a>
         <a href="#services" class="btn-ghost">Learn More</a>
       </div>
     </div>
-    <div class="hero-right">
+    <div class="hero-right" aria-hidden="true">
       <div class="hero-right-inner">
         <div class="deco-circle">
           <span class="deco-circle-center">✦</span>
@@ -49,17 +57,17 @@
     <h2 class="section-title">A practice built around <em>you</em></h2>
     <div class="services-grid">
       <div class="service-card">
-        <div class="service-num">01</div>
+        <div class="service-num" aria-hidden="true">01</div>
         <h3 class="service-name">Reformer Pilates</h3>
         <p class="service-desc">Full-body resistance training using the Reformer apparatus. Build strength, flexibility, and control at your own pace.</p>
       </div>
       <div class="service-card">
-        <div class="service-num">02</div>
+        <div class="service-num" aria-hidden="true">02</div>
         <h3 class="service-name">Apparatus Classes</h3>
         <p class="service-desc">Cadillac, Chair, Springboard, Ladder Barrel — a complete apparatus experience for every level of practitioner.</p>
       </div>
       <div class="service-card">
-        <div class="service-num">03</div>
+        <div class="service-num" aria-hidden="true">03</div>
         <h3 class="service-name">Private Sessions</h3>
         <p class="service-desc">One-on-one instruction tailored to your body and goals. Ideal for beginners, recovery, or deepening your practice.</p>
       </div>
@@ -80,25 +88,29 @@
       <h2 class="section-title">Ready to begin<br>your <em>journey?</em></h2>
       <div class="contact-intro">
         <p>Whether you're brand new to Pilates or returning to your practice, I'd love to hear from you.</p>
-        <p>Fill out the form and I'll get back to you within 24 hours to schedule your first session.</p>
+        <p>The inquiry form is being prepared for online scheduling.</p>
       </div>
     </div>
-    <div class="contact-form">
+    <form class="contact-form" method="post" aria-describedby="contact-status">
+      <p id="contact-status" class="form-notice">Online inquiries are not yet available. This form will be enabled once message delivery is connected.</p>
+      <fieldset class="contact-fields" disabled>
       <div class="form-field">
-        <label>Your name</label>
-        <input type="text" placeholder="Jane Smith" />
+        <label for="contact-name">Your name</label>
+        <input id="contact-name" name="name" type="text" autocomplete="name" placeholder="Jane Smith" required maxlength="100" />
       </div>
       <div class="form-field">
-        <label>Email address</label>
-        <input type="email" placeholder="jane@email.com" />
+        <label for="contact-email">Email address</label>
+        <input id="contact-email" name="email" type="email" autocomplete="email" placeholder="jane@email.com" required maxlength="254" />
       </div>
       <div class="form-field">
-        <label>Message</label>
-        <textarea rows="5" placeholder="Tell me a little about your goals..."></textarea>
+        <label for="contact-message">Message</label>
+        <textarea id="contact-message" name="message" rows="5" placeholder="Tell me a little about your goals..." required maxlength="2000"></textarea>
       </div>
-      <button class="form-submit">Send Message</button>
-    </div>
+      <button class="form-submit" type="submit">Send Message</button>
+      </fieldset>
+    </form>
   </section>
+  </main>
 
   <footer>
     <span class="footer-logo">Holistic Austin</span>
