@@ -485,3 +485,10 @@ nav { padding-block: 1rem; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .hero-eyebrow, .hero-title, .hero-sub, .hero-cta, .hero-right { opacity: 1; }
 }
+
+/* Contact privacy and verification */
+.form-privacy { font-size: 14px; color: var(--muted); line-height: 1.6; }
+.form-privacy a { color: var(--sage-text); text-decoration: underline; }
+.privacy-confirm { display: flex; gap: 0.65rem; align-items: flex-start; font-size: 14px; line-height: 1.5; color: var(--charcoal); }
+.privacy-confirm input { flex: 0 0 auto; margin-top: 0.2rem; width: 18px; height: 18px; accent-color: var(--sage-text); }
+#contact-challenge { min-width: 0; max-width: 100%; }

@@ -91,8 +91,8 @@
         <p>Use this form for scheduling questions. Please don’t include medical or other sensitive information.</p>
       </div>
     </div>
-    <form class="contact-form" method="post" action="/api/contact" aria-describedby="contact-status">
-      <p id="contact-status" class="form-notice" role="status">Online inquiries are not yet available. This form will be enabled once message delivery is connected.</p>
+    <form class="contact-form" method="post" action="/api/contact" aria-describedby="contact-status contact-privacy">
+      <p id="contact-status" class="form-notice" role="status">Online inquiries are currently unavailable. Please try again later.</p>
       <fieldset class="contact-fields" disabled>
       <div class="form-field">
         <label for="contact-name">Your name</label>
@@ -108,7 +108,10 @@
       </div>
       <div hidden><label for="contact-website">Leave this blank</label>
         <input id="contact-website" name="website" tabindex="-1" autocomplete="off" /></div>
-      <button class="form-submit" type="submit">Send Message</button>
+      <p class="form-privacy" id="contact-privacy">Your name, email and message are sent to Holistic Austin through Resend for responding to your inquiry. Cloudflare Turnstile helps prevent spam; short-lived, pseudonymous rate-limit records help prevent abuse. Do not include medical records, diagnoses, payment details or other sensitive information. <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener noreferrer">Cloudflare privacy policy</a>.</p>
+      <label class="privacy-confirm"><input type="checkbox" name="privacy" value="yes" required /> <span>I understand and will use this form only for general or scheduling inquiries.</span></label>
+      <div id="contact-challenge"></div>
+      <button class="form-submit" type="submit" disabled>Send Message</button>
       </fieldset>
     </form>
   </section>
